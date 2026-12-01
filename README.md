@@ -15,13 +15,13 @@ If you use Claude Code, Nexus also shows a live map of your Claude sessions on y
 
 ## Download
 
-Version 0.1.20
+Version 0.1.21
 
 | Your computer | Download |
 |---|---|
-| Mac with Apple silicon (M1 or newer) | [Nexus-0.1.20-mac-arm64.dmg](https://github.com/nobluezz/Nexus/releases/download/v0.1.20/Nexus-0.1.20-mac-arm64.dmg) |
-| Mac with an Intel processor | [Nexus-0.1.20-mac-x64.dmg](https://github.com/nobluezz/Nexus/releases/download/v0.1.20/Nexus-0.1.20-mac-x64.dmg) |
-| Windows 10 or 11 (64-bit) | [Nexus-Setup-0.1.20-x64.exe](https://github.com/nobluezz/Nexus/releases/download/v0.1.20/Nexus-Setup-0.1.20-x64.exe) |
+| Mac with Apple silicon (M1 or newer) | [Nexus-0.1.21-mac-arm64.dmg](https://github.com/nobluezz/Nexus/releases/download/v0.1.21/Nexus-0.1.21-mac-arm64.dmg) |
+| Mac with an Intel processor | [Nexus-0.1.21-mac-x64.dmg](https://github.com/nobluezz/Nexus/releases/download/v0.1.21/Nexus-0.1.21-mac-x64.dmg) |
+| Windows 10 or 11 (64-bit) | [Nexus-Setup-0.1.21-x64.exe](https://github.com/nobluezz/Nexus/releases/download/v0.1.21/Nexus-Setup-0.1.21-x64.exe) |
 
 **On Windows, please use 0.1.13 or newer.** It fixes two security flaws on the This PC page in 0.1.11 and 0.1.12. The Mac version never had them.
 
@@ -62,6 +62,13 @@ Everything stays on your computer: your trees, chats, files and saved keys. Noth
 - Windows: `%APPDATA%\Nexus`
 
 Saved keys are encrypted with a key held by the macOS Keychain or Windows data protection, so they only open for you on your computer.
+
+## Your account and password
+
+- **Your account lives on the computer you made it on.** It isn't on your other computers: there you make an account of its own, or sign in to your company's Nexus server, which is one account for all your devices.
+- **Forgot your password?** Choose **Forgot password?** on the sign-in page and enter your email. Nexus asks you to confirm, then lets you choose a new one. Your trees, chats and files stay as they are. Nexus sends no email: this works because you are at the computer your account lives on.
+- **Lock your computer when you leave it.** Anyone who can use your computer's login can reset a Nexus password there, just as they could already open Nexus's files.
+- **A company server from a new computer:** on the sign-in page choose **Sign in to a company server instead** and enter its address. If you forget your password there, whoever runs the server makes you a link that works once.
 
 ## Connecting Google or Microsoft 365
 
